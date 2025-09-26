@@ -88,3 +88,10 @@ contract ChallengeTwoScript is Script {
 
 
 }
+
+
+
+//  Admin Address: 0x51816a1b29569fbB1a56825C375C254742a9c5e1
+//   VaultTokens deployed at: 0x1F75cdb5c9F0513Cea9F3E8aaB9F3B49cedB405b
+//   Factory deployed at: 0x57194636816DdB2B0B0c257E679Db8553CeEDfa2
+//   Factory VT balance: 5000000000000000000000
